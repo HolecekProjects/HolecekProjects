@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/HolecekProjects">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=C65D3B&center=true&vCenter=true&width=560&lines=Aspiring+penetration+tester;Freelance+web+developer;Training+language+models+from+scratch;Open+to+IT+opportunities+%F0%9F%87%A8%F0%9F%87%BF" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=C65D3B&center=true&vCenter=true&width=560&lines=Aspiring+penetration+tester;Freelance+web+developer;Training+language+models+from+scratch;Open+to+IT+opportunities" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -22,38 +22,38 @@
 
 ---
 
-## 👋 About me
+## About me
 
 I'm a secondary school student from Prague who splits his time between **breaking things** and **building things**.
 
-- 🛡️ Focused on **offensive security & penetration testing**: practising on TryHackMe and Hack The Box, always within legal and authorised scope
-- 💻 Doing **freelance web development**, mostly modern static sites built with Astro
-- 🧠 Co-author of **ChronosLLM**, a language model trained from scratch on texts written before 2006
-- ☕ Comfortable in **Java**, also working with Python, Rust and TypeScript
-- 🎯 Currently looking for **my first role in IT**: internship, junior position or part-time work
+- Focused on **offensive security & penetration testing**: practising on TryHackMe and Hack The Box, always within legal and authorised scope
+- Doing **freelance web development**, mostly modern static sites built with Astro
+- Co-author of **ChronosLLM**, a language model trained from scratch on texts written before 2006
+- Comfortable in **Java**, also working with Python, Rust and TypeScript
+- Currently looking for **my first role in IT**: internship, junior position or part-time work
 
 ---
 
-## 🚀 Featured project
+## Featured project
 
 <table>
   <tr>
     <td valign="top">
-      <h3>🛂 Papers, Please cheat sheet</h3>
+      <h3>Papers, Please cheat sheet</h3>
       <p>Unofficial day-by-day companion for <i>Papers, Please</i>: rules, documents, EZIC, endings and achievements. Installable PWA that reads assets from your own copy of the game.</p>
       <p>
         <img src="https://img.shields.io/badge/Astro-1a1a1a?style=flat-square&logo=astro&logoColor=C65D3B"/>
         <img src="https://img.shields.io/badge/TypeScript-1a1a1a?style=flat-square&logo=typescript&logoColor=C65D3B"/>
         <img src="https://img.shields.io/badge/PWA-1a1a1a?style=flat-square&logo=pwa&logoColor=C65D3B"/>
       </p>
-      <a href="https://github.com/HolecekProjects/papers-please">📂 Repository</a>
+      <a href="https://github.com/HolecekProjects/papers-please">Repository</a>
     </td>
   </tr>
 </table>
 
 ---
 
-## 🛠️ Tech stack
+## Tech stack
 
 **Languages**<br>
 <img src="https://img.shields.io/badge/Java-1a1a1a?style=for-the-badge&logo=openjdk&logoColor=C65D3B"/>
@@ -80,19 +80,19 @@ I'm a secondary school student from Prague who splits his time between **breakin
 
 ---
 
-## 📜 Certifications & learning
+## Certifications & learning
 
-| | Certification | Status |
-|---|---|---|
-| ✅ | Elements of AI (University of Helsinki) | Completed |
-| ⏳ | ISC2 Certified in Cybersecurity (CC) | In progress |
-| ⏳ | Microsoft SC-900: Security, Compliance & Identity | In progress |
-| ⏳ | Microsoft AZ-900: Azure Fundamentals | In progress |
-| ⏳ | Microsoft AI-900: Azure AI Fundamentals | In progress |
+| Certification | Status |
+|---|---|
+| Elements of AI (University of Helsinki) | Completed |
+| ISC2 Certified in Cybersecurity (CC) | In progress |
+| Microsoft SC-900: Security, Compliance & Identity | In progress |
+| Microsoft AZ-900: Azure Fundamentals | In progress |
+| Microsoft AI-900: Azure AI Fundamentals | In progress |
 
 ---
 
-## 📊 GitHub stats
+## GitHub stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=HolecekProjects&show_icons=true&include_all_commits=true&hide_border=true&theme=transparent&title_color=C65D3B&icon_color=C65D3B&text_color=7d8590" alt="GitHub stats"/>
