@@ -34,11 +34,11 @@ I'm a secondary school student from Prague who splits his time between **breakin
 
 ---
 
-## 🚀 Featured projects
+## 🚀 Featured project
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td valign="top">
       <h3>🛂 Papers, Please cheat sheet</h3>
       <p>Unofficial day-by-day companion for <i>Papers, Please</i>: rules, documents, EZIC, endings and achievements. Installable PWA that reads assets from your own copy of the game.</p>
       <p>
@@ -47,16 +47,6 @@ I'm a secondary school student from Prague who splits his time between **breakin
         <img src="https://img.shields.io/badge/PWA-1a1a1a?style=flat-square&logo=pwa&logoColor=C65D3B"/>
       </p>
       <a href="https://github.com/HolecekProjects/papers-please">📂 Repository</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎲 D10 dice</h3>
-      <p>Lightweight ten-sided die web app that logs every roll to Supabase. Secured with row-level security: anyone can write a roll, only the owner can read the history.</p>
-      <p>
-        <img src="https://img.shields.io/badge/JavaScript-1a1a1a?style=flat-square&logo=javascript&logoColor=C65D3B"/>
-        <img src="https://img.shields.io/badge/Supabase-1a1a1a?style=flat-square&logo=supabase&logoColor=C65D3B"/>
-        <img src="https://img.shields.io/badge/PostgreSQL-1a1a1a?style=flat-square&logo=postgresql&logoColor=C65D3B"/>
-      </p>
-      <a href="https://github.com/HolecekProjects/kostka10cestina">📂 Repository</a>
     </td>
   </tr>
 </table>
