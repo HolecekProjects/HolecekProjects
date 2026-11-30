@@ -48,12 +48,23 @@ Student from Prague, Czech Republic. I spend most of my time on **security**, **
 
 ## Certifications
 
+<p>
+  <a href="https://academy.claude.com/verify/fe4cb9cde0bdd3b0e04ff3ba384e9b02"><img src="https://img.shields.io/badge/Claude%20Code%20101-Verified-1a1a1a?style=for-the-badge&logo=claude&logoColor=C65D3B" alt="Claude Code 101"/></a>
+  <a href="https://academy.claude.com/verify/8990306790d8f9ced4bd17fdaae816cd"><img src="https://img.shields.io/badge/Claude%20101-Verified-1a1a1a?style=for-the-badge&logo=claude&logoColor=C65D3B" alt="Claude 101"/></a>
+  <a href="https://academy.claude.com/verify/2c792fc96a43fc6128e7dd17defff0cf"><img src="https://img.shields.io/badge/Claude%20Code%20in%20Action-Verified-1a1a1a?style=for-the-badge&logo=claude&logoColor=C65D3B" alt="Claude Code in Action"/></a>
+  <a href="https://academy.claude.com/verify/f6f6827b5dac59cf03a51a0c544fa8a6"><img src="https://img.shields.io/badge/Intro%20to%20Claude%20Cowork-Verified-1a1a1a?style=for-the-badge&logo=claude&logoColor=C65D3B" alt="Introduction to Claude Cowork"/></a>
+</p>
+
 <details>
-  <summary><b>Show certifications</b></summary>
+  <summary><b>Show all certifications</b></summary>
   <br>
 
 | Certification | Issuer | Status |
 |---|---|---|
+| [Claude Code 101](https://academy.claude.com/verify/fe4cb9cde0bdd3b0e04ff3ba384e9b02) | Claude Academy (Anthropic) | Completed Jun 2026 |
+| [Claude 101](https://academy.claude.com/verify/8990306790d8f9ced4bd17fdaae816cd) | Claude Academy (Anthropic) | Completed Nov 2026 |
+| [Claude Code in Action](https://academy.claude.com/verify/2c792fc96a43fc6128e7dd17defff0cf) | Claude Academy (Anthropic) | Completed Nov 2026 |
+| [Introduction to Claude Cowork](https://academy.claude.com/verify/f6f6827b5dac59cf03a51a0c544fa8a6) | Claude Academy (Anthropic) | Completed Nov 2026 |
 | Elements of AI | University of Helsinki | Completed |
 | Certified in Cybersecurity (CC) | ISC2 | In progress |
 | SC-900: Security, Compliance & Identity | Microsoft | In progress |
