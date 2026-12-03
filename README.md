@@ -38,9 +38,10 @@ Student from Prague, Czech Republic. I spend most of my time on **security**, **
       <h3><a href="https://github.com/HolecekProjects/inspectors-ledger">Inspector's Ledger</a></h3>
       <p>Day-by-day cheat sheet for <i>Papers, Please</i>: rules, documents, seals, EZIC, endings and achievements, one A4 page per day. Uses graphics from your own copy of the game and reads progress from Steam. Czech and English.</p>
       <p>
-        <img src="https://img.shields.io/badge/version-1.5.1-C65D3B?style=flat-square" alt="Version 1.5.1"/>
+        <img src="https://img.shields.io/badge/version-1.6.0-C65D3B?style=flat-square" alt="Version 1.6.0"/>
         <img src="https://img.shields.io/badge/Astro-1a1a1a?style=flat-square&logo=astro&logoColor=C65D3B" alt="Astro"/>
         <img src="https://img.shields.io/badge/TypeScript-1a1a1a?style=flat-square&logo=typescript&logoColor=C65D3B" alt="TypeScript"/>
+        <img src="https://img.shields.io/badge/Windows%20%7C%20Linux-1a1a1a?style=flat-square" alt="Windows and Linux"/>
         <img src="https://img.shields.io/badge/license-MIT-1a1a1a?style=flat-square" alt="MIT"/>
       </p>
     </td>
