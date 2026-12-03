@@ -35,7 +35,7 @@ Student from Prague, Czech Republic. I spend most of my time on **security**, **
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/HolecekProjects/papers-please">Papers, Please cheat sheet</a></h3>
+      <h3><a href="https://github.com/HolecekProjects/inspectors-ledger">Inspector's Ledger</a></h3>
       <p>Day-by-day cheat sheet for <i>Papers, Please</i>: rules, documents, seals, EZIC, endings and achievements, one A4 page per day. Uses graphics from your own copy of the game and reads progress from Steam. Czech and English.</p>
       <p>
         <img src="https://img.shields.io/badge/version-1.5.1-C65D3B?style=flat-square" alt="Version 1.5.1"/>
