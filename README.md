@@ -25,10 +25,10 @@ Student from Prague, Czech Republic. I spend most of my time on **security**, **
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/HolecekProjects/browserutil">browserutil</a></h3>
-      <p>WinUtil-style tool for web browsers. Sets up Chrome, Edge, Brave, Vivaldi, Firefox and its forks in one place, from appearance to LibreWolf-level hardening, with a preview of every change, backups and one-click revert. CLI and desktop app.</p>
+      <h3><a href="https://github.com/HolecekProjects/browser-forge">Browser Forge</a></h3>
+      <p>WinUtil-style tool for web browsers. Sets up Chrome, Edge, Brave, Vivaldi, Firefox and its forks in one place, from appearance to LibreWolf-level hardening, with a preview of every change, backups, one-click revert and automatic updates. CLI and desktop app.</p>
       <p>
-        <img src="https://img.shields.io/github/v/release/HolecekProjects/browserutil?style=flat-square&color=C65D3B&label=release" alt="Latest release"/>
+        <img src="https://img.shields.io/github/v/release/HolecekProjects/browser-forge?style=flat-square&color=C65D3B&label=release" alt="Latest release"/>
         <img src="https://img.shields.io/badge/Rust-1a1a1a?style=flat-square&logo=rust&logoColor=C65D3B" alt="Rust"/>
         <img src="https://img.shields.io/badge/Windows-1a1a1a?style=flat-square" alt="Windows"/>
         <img src="https://img.shields.io/badge/license-MIT-1a1a1a?style=flat-square" alt="MIT"/>
