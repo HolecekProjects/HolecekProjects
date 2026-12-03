@@ -23,6 +23,12 @@ Student from Prague, Czech Republic. I spend most of my time on **security**, **
 ## Projects
 
 <p>
+  <a href="https://github.com/HolecekProjects/browserutil">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=HolecekProjects&repo=browserutil&show_owner=false&description_lines_count=2&bg_color=0d1117&border_color=30363d&title_color=C65D3B&icon_color=C65D3B&text_color=c9d1d9">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=HolecekProjects&repo=browserutil&show_owner=false&description_lines_count=2&bg_color=ffffff&border_color=d0d7de&title_color=C65D3B&icon_color=C65D3B&text_color=57606a" alt="browserutil">
+    </picture>
+  </a>
   <a href="https://github.com/HolecekProjects/papers-please">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=HolecekProjects&repo=papers-please&show_owner=false&description_lines_count=2&bg_color=0d1117&border_color=30363d&title_color=C65D3B&icon_color=C65D3B&text_color=c9d1d9">
