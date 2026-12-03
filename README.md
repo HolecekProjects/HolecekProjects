@@ -22,32 +22,51 @@ Student from Prague, Czech Republic. I spend most of my time on **security**, **
 
 ## Projects
 
-<p>
-  <a href="https://github.com/HolecekProjects/browserutil">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=HolecekProjects&repo=browserutil&show_owner=false&description_lines_count=2&bg_color=0d1117&border_color=30363d&title_color=C65D3B&icon_color=C65D3B&text_color=c9d1d9">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=HolecekProjects&repo=browserutil&show_owner=false&description_lines_count=2&bg_color=ffffff&border_color=d0d7de&title_color=C65D3B&icon_color=C65D3B&text_color=57606a" alt="browserutil">
-    </picture>
-  </a>
-  <a href="https://github.com/HolecekProjects/papers-please">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=HolecekProjects&repo=papers-please&show_owner=false&description_lines_count=2&bg_color=0d1117&border_color=30363d&title_color=C65D3B&icon_color=C65D3B&text_color=c9d1d9">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=HolecekProjects&repo=papers-please&show_owner=false&description_lines_count=2&bg_color=ffffff&border_color=d0d7de&title_color=C65D3B&icon_color=C65D3B&text_color=57606a" alt="Papers, Please cheat sheet">
-    </picture>
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/HolecekProjects/browserutil">browserutil</a></h3>
+      <p>WinUtil-style tool for web browsers. Sets up Chrome, Edge, Brave, Vivaldi, Firefox and its forks in one place, from appearance to LibreWolf-level hardening, with a preview of every change, backups and one-click revert. CLI and desktop app.</p>
+      <p>
+        <img src="https://img.shields.io/github/v/release/HolecekProjects/browserutil?style=flat-square&color=C65D3B&label=release" alt="Latest release"/>
+        <img src="https://img.shields.io/badge/Rust-1a1a1a?style=flat-square&logo=rust&logoColor=C65D3B" alt="Rust"/>
+        <img src="https://img.shields.io/badge/Windows-1a1a1a?style=flat-square" alt="Windows"/>
+        <img src="https://img.shields.io/badge/license-MIT-1a1a1a?style=flat-square" alt="MIT"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/HolecekProjects/papers-please">Papers, Please cheat sheet</a></h3>
+      <p>Day-by-day cheat sheet for <i>Papers, Please</i>: rules, documents, seals, EZIC, endings and achievements, one A4 page per day. Uses graphics from your own copy of the game and reads progress from Steam. Czech and English.</p>
+      <p>
+        <img src="https://img.shields.io/badge/version-1.5.1-C65D3B?style=flat-square" alt="Version 1.5.1"/>
+        <img src="https://img.shields.io/badge/Astro-1a1a1a?style=flat-square&logo=astro&logoColor=C65D3B" alt="Astro"/>
+        <img src="https://img.shields.io/badge/TypeScript-1a1a1a?style=flat-square&logo=typescript&logoColor=C65D3B" alt="TypeScript"/>
+        <img src="https://img.shields.io/badge/license-MIT-1a1a1a?style=flat-square" alt="MIT"/>
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br>
 
 ## Tech stack
 
 <p>
-  <a href="https://skillicons.dev">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,python,rust,ts,js,html,css,astro,django,latex,linux,git,vscode,netlify,vercel&perline=15&theme=dark">
-      <img src="https://skillicons.dev/icons?i=java,python,rust,ts,js,html,css,astro,django,latex,linux,git,vscode,netlify,vercel&perline=15&theme=light" alt="Tech stack">
-    </picture>
-  </a>
+  <img src="https://img.shields.io/badge/Java-1a1a1a?style=for-the-badge&logo=openjdk&logoColor=C65D3B" alt="Java"/>
+  <img src="https://img.shields.io/badge/Python-1a1a1a?style=for-the-badge&logo=python&logoColor=C65D3B" alt="Python"/>
+  <img src="https://img.shields.io/badge/Rust-1a1a1a?style=for-the-badge&logo=rust&logoColor=C65D3B" alt="Rust"/>
+  <img src="https://img.shields.io/badge/TypeScript-1a1a1a?style=for-the-badge&logo=typescript&logoColor=C65D3B" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/JavaScript-1a1a1a?style=for-the-badge&logo=javascript&logoColor=C65D3B" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/HTML-1a1a1a?style=for-the-badge&logo=html5&logoColor=C65D3B" alt="HTML"/>
+  <img src="https://img.shields.io/badge/CSS-1a1a1a?style=for-the-badge&logo=css&logoColor=C65D3B" alt="CSS"/>
+  <br>
+  <img src="https://img.shields.io/badge/Astro-1a1a1a?style=for-the-badge&logo=astro&logoColor=C65D3B" alt="Astro"/>
+  <img src="https://img.shields.io/badge/Django-1a1a1a?style=for-the-badge&logo=django&logoColor=C65D3B" alt="Django"/>
+  <img src="https://img.shields.io/badge/LaTeX-1a1a1a?style=for-the-badge&logo=latex&logoColor=C65D3B" alt="LaTeX"/>
+  <img src="https://img.shields.io/badge/Linux-1a1a1a?style=for-the-badge&logo=linux&logoColor=C65D3B" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Git-1a1a1a?style=for-the-badge&logo=git&logoColor=C65D3B" alt="Git"/>
+  <img src="https://img.shields.io/badge/Netlify-1a1a1a?style=for-the-badge&logo=netlify&logoColor=C65D3B" alt="Netlify"/>
+  <img src="https://img.shields.io/badge/Vercel-1a1a1a?style=for-the-badge&logo=vercel&logoColor=C65D3B" alt="Vercel"/>
 </p>
 
 <br>
@@ -82,17 +101,6 @@ Student from Prague, Czech Republic. I spend most of my time on **security**, **
 <br>
 
 ## GitHub activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=HolecekProjects&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=C65D3B&icon_color=C65D3B&text_color=c9d1d9">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=HolecekProjects&show_icons=true&include_all_commits=true&hide_border=true&bg_color=ffffff&title_color=C65D3B&icon_color=C65D3B&text_color=57606a" alt="GitHub stats">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=HolecekProjects&layout=compact&hide_border=true&bg_color=0d1117&title_color=C65D3B&text_color=c9d1d9">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HolecekProjects&layout=compact&hide_border=true&bg_color=ffffff&title_color=C65D3B&text_color=57606a" alt="Top languages">
-  </picture>
-</p>
 
 <p align="center">
   <picture>
