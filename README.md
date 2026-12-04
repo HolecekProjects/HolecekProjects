@@ -46,6 +46,20 @@ Student from Prague, Czech Republic. I spend most of my time on **security**, **
       </p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/HolecekProjects/agent-antivirus">Agent Antivirus</a></h3>
+      <p>Pre-install security scanner for Claude skills, plugins, hooks and MCP servers. Catches prompt injection, hidden instructions, credential theft, tool poisoning and rug pulls using pattern rules, Python taint analysis and config checks, then explains the findings. Works in Claude Code and the Claude app, with SARIF output for GitHub code scanning.</p>
+      <p>
+        <img src="https://img.shields.io/github/v/release/HolecekProjects/agent-antivirus?style=flat-square&color=C65D3B&label=release" alt="Latest release"/>
+        <img src="https://img.shields.io/badge/Python-1a1a1a?style=flat-square&logo=python&logoColor=C65D3B" alt="Python"/>
+        <img src="https://img.shields.io/badge/Claude%20Code-1a1a1a?style=flat-square&logo=claude&logoColor=C65D3B" alt="Claude Code"/>
+        <img src="https://img.shields.io/badge/Windows%20%7C%20macOS%20%7C%20Linux-1a1a1a?style=flat-square" alt="Windows, macOS and Linux"/>
+        <img src="https://img.shields.io/badge/license-MIT-1a1a1a?style=flat-square" alt="MIT"/>
+      </p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 <br>
