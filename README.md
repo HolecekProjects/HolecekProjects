@@ -89,6 +89,7 @@ Student from Prague, Czech Republic. I spend most of my time on **security**, **
 ## Certifications
 
 <p>
+  <a href="https://certificates.mooc.fi/validate/atj5l85fm9"><img src="https://img.shields.io/badge/Elements%20of%20AI-Verified-1a1a1a?style=for-the-badge&logo=academia&logoColor=C65D3B" alt="Elements of AI"/></a>
   <a href="https://academy.claude.com/verify/fe4cb9cde0bdd3b0e04ff3ba384e9b02"><img src="https://img.shields.io/badge/Claude%20Code%20101-Verified-1a1a1a?style=for-the-badge&logo=claude&logoColor=C65D3B" alt="Claude Code 101"/></a>
   <a href="https://academy.claude.com/verify/8990306790d8f9ced4bd17fdaae816cd"><img src="https://img.shields.io/badge/Claude%20101-Verified-1a1a1a?style=for-the-badge&logo=claude&logoColor=C65D3B" alt="Claude 101"/></a>
   <a href="https://academy.claude.com/verify/2c792fc96a43fc6128e7dd17defff0cf"><img src="https://img.shields.io/badge/Claude%20Code%20in%20Action-Verified-1a1a1a?style=for-the-badge&logo=claude&logoColor=C65D3B" alt="Claude Code in Action"/></a>
@@ -101,11 +102,11 @@ Student from Prague, Czech Republic. I spend most of my time on **security**, **
 
 | Certification | Issuer | Status |
 |---|---|---|
+| [Elements of AI](https://certificates.mooc.fi/validate/atj5l85fm9) | University of Helsinki & MinnaLearn (2 ECTS) | Completed Jun 2026 |
 | [Claude Code 101](https://academy.claude.com/verify/fe4cb9cde0bdd3b0e04ff3ba384e9b02) | Claude Academy (Anthropic) | Completed Jun 2026 |
 | [Claude 101](https://academy.claude.com/verify/8990306790d8f9ced4bd17fdaae816cd) | Claude Academy (Anthropic) | Completed Nov 2026 |
 | [Claude Code in Action](https://academy.claude.com/verify/2c792fc96a43fc6128e7dd17defff0cf) | Claude Academy (Anthropic) | Completed Nov 2026 |
 | [Introduction to Claude Cowork](https://academy.claude.com/verify/f6f6827b5dac59cf03a51a0c544fa8a6) | Claude Academy (Anthropic) | Completed Nov 2026 |
-| Elements of AI | University of Helsinki | Completed |
 | Certified in Cybersecurity (CC) | ISC2 | In progress |
 | SC-900: Security, Compliance & Identity | Microsoft | In progress |
 | AZ-900: Azure Fundamentals | Microsoft | In progress |
